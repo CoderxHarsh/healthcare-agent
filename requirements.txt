@@ -13,3 +13,5 @@ uvicorn #installed with fastapi
 sqlalchemy #for ORM support
 asyncpg # for async PostgreSQL support
 psycopg2-binary  # for PostgreSQL support
+
+pandas # for data manipulation and analysis
